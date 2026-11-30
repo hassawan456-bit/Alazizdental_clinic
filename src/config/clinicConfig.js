@@ -23,6 +23,51 @@ export const clinicConfig = {
     Instagram: 'https://www.instagram.com/al.azizdentalclinic/',
     Facebook: 'https://www.facebook.com/share/1EbbdAvnss/?mibextid=wwXIfr',
   },
+  smileResults: [
+    {
+      title: 'Teeth whitening',
+      description: 'Professional whitening may reduce certain stains. Results depend on the cause of discoloration and individual tooth shade.',
+      comparisonImage: 'https://i0.wp.com/athenaeumpub.com/wp-content/uploads/Before-lower-and-after-upper-intraoral-photographs-obtained-using-mobile-dental-photography-with-a-dental-contrastor.-The-contrastor-isolates-the-teeth-from-surrounding-tissues.png?resize=750%2C422&ssl=1',
+      imageAlt: 'Before and after whitening example from a published dental case report.',
+      imageCredit: 'Rim Bourgi et al.', sourceUrl: 'https://athenaeumpub.com/in-office-tooth-whitening-using-6-hydrogen-peroxide-a-case-report-emphasizing-digital-shade-analysis-and-optical-magnification/', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+    },
+    {
+      title: 'Cleaning & scaling',
+      description: 'Professional cleaning removes plaque and tartar buildup to support healthier gums and a fresher smile.',
+      comparisonImage: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gingivitis-before-and-after-3.jpg/1280px-Gingivitis-before-and-after-3.jpg',
+      imageAlt: 'Gum health before and after scaling example.',
+      imageCredit: 'Onetimeuseaccount', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gingivitis-before-and-after-3.jpg', license: 'CC0 1.0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+    },
+    {
+      title: 'Root canal care',
+      description: 'These dental X-rays show a tooth before root canal treatment and after the canal was filled.',
+      before: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/ZMO0582-R01.jpg',
+      after: 'https://upload.wikimedia.org/wikipedia/commons/6/68/ZMO0582-R03.jpg',
+      imageAlt: 'Root canal X-ray example, before treatment and after filling.',
+      imageCredit: 'Michael Ottenbruch', sourceUrl: 'https://commons.wikimedia.org/wiki/File:ZMO0582-R01.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    },
+    {
+      title: 'Dental implants',
+      description: 'An example of full-arch rehabilitation with immediate-loading dental implants.',
+      comparisonImage: 'https://upload.wikimedia.org/wikipedia/commons/2/28/Caso_real_implantes_dentales_carga_inmediata_Jesus_Palma_Ortiz2.jpg',
+      imageAlt: 'Before and after dental implant rehabilitation example.',
+      imageCredit: 'GrupoMedicodental', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Caso_real_implantes_dentales_carga_inmediata_Jesus_Palma_Ortiz2.jpg', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+    },
+    {
+      title: 'Braces & alignment',
+      description: 'An example of orthodontic treatment with removable braces.',
+      comparisonImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4f/Before_and_After_Photos_following_Orthodontic_Treatment_-_Teeth_Braces.jpg',
+      imageAlt: 'Before and after orthodontic treatment example.',
+      imageCredit: 'Jeffrey Dorfman', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Before_and_After_Photos_following_Orthodontic_Treatment_-_Teeth_Braces.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    },
+    {
+      title: 'General dentistry',
+      description: 'An example showing crown replacement and restorative dental care.',
+      comparisonImage: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Feldspathic_VM9_Porcelain_Crowns.jpg',
+      imageAlt: 'Before and after crown restoration example.',
+      imageCredit: 'AmirAttallah', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Feldspathic_VM9_Porcelain_Crowns.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+  ],
   dentists: [
     {
       name: 'Dr. Azhar M. Aziz',

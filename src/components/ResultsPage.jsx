@@ -1,17 +1,15 @@
-import { ArrowLeft, ArrowUpRight, Instagram } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { clinicConfig } from '../config/clinicConfig.js'
+import CompareSlider from './CompareSlider.jsx'
 
 export default function ResultsPage() {
   return <section className="directory-page results-page"><div className="container">
     <a className="back-link" href="#home"><ArrowLeft size={16} /> Back to home</a>
     <div className="directory-heading">
-      <span className="eyebrow">SMILE STORIES & CLINIC UPDATES</span>
-      <h1>Follow along on <em>Instagram.</em></h1>
-      <p>Visit our Instagram profile for updates and a closer look at Al Aziz Dental Clinic.</p>
-      <a className="button button-dark" href={clinicConfig.socials.Instagram} target="_blank" rel="noopener noreferrer">
-        <Instagram size={17} /> Visit our Instagram <ArrowUpRight size={17} />
-      </a>
-      <p className="results-edit-note">Patient photos are shared by the clinic with permission.</p>
+      <span className="eyebrow">BEFORE & AFTER EXAMPLES</span>
+      <h1>Every smile has<br />its own <em>story.</em></h1>
+      <p>Illustrative examples of common dental treatments. Every smile and treatment plan is different.</p>
     </div>
+    <div className="results-grid">{clinicConfig.smileResults.map((result, index) => <CompareSlider result={result} key={`${result.title}-${index}`} />)}</div>
   </div></section>
 }
