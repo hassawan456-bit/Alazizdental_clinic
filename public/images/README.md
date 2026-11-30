@@ -1,5 +1,14 @@
-# Clinic image replacements
+# Clinic image notes
 
-Replace the stock photos in this folder with the clinic's own approved, optimized photographs when available. The current temporary assets are `hero-dentist.jpg`, `clinic-interior.jpg`, `dentist-profile.jpg`, `teeth-whitening.jpg`, `dental-cleaning.jpg`, `root-canal.jpg`, `dental-implants.jpg`, `braces.jpg`, and `cosmetic-dentistry.jpg`. Keep the same names to avoid editing the components. The logo is a lightweight SVG at `/favicon.svg`; replace `logo` in `src/config/clinicConfig.js` if a branded logo is supplied.
+Service images are locally served from this folder and are illustrative treatment photos; they do not represent patient outcomes from this clinic. Replace them with clinic-owned photos only when the clinic has permission to publish them.
 
-The temporary photographs are downloaded from Unsplash and served locally for consistent loading. They are generic visual placeholders and do not depict this clinic or its dentist. Replace the dentist portrait with a real, authorized portrait before launch, and replace clinic / service imagery with approved clinic photos where possible. No dentist identity or credentials are represented as real.
+Selected image sources:
+
+- `teeth-whitening.jpg` — Pexels, https://www.pexels.com/photo/dentist-whitening-mans-teeth-5622271/
+- `dental-cleaning.jpg` — Pexels, https://www.pexels.com/photo/a-person-getting-his-teeth-cleaned-by-a-dentist-6812536/
+- `braces.jpg` — Pexels, https://www.pexels.com/photo/patient-having-a-dental-treatment-6529107/
+- `clear-aligners.jpg` — Pexels, https://www.pexels.com/photo/person-holding-clear-orthodontic-aligner-28470229/
+- `root-canal.jpg` — Ruth Holcomb / U.S. Air Force, public domain, https://commons.wikimedia.org/wiki/File:Root_canal_on_a_patient.jpg
+- `zirconia-teeth.jpg` — James Roback / UticaDentalLab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Single_Unit_Zirconia_Anterior_Dental_Crown.jpg
+
+Other clinic and doctor images are supplied assets. Review their publication permissions before replacing or reusing them.
