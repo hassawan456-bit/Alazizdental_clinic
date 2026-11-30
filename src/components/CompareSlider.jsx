@@ -24,6 +24,6 @@ export default function CompareSlider({ result }) {
       <span className="compare-divider"><MoveHorizontal size={15} /></span>
       <input type="range" min="0" max="100" value={position} aria-label={`Compare before and after examples for ${result.title}`} onChange={(event) => setPosition(Number(event.target.value))} />
     </div>}
-    <div className="result-description"><span className="eyebrow">TREATMENT</span><h3>{result.title}</h3><p>{result.description}</p>{result.imageCredit && <p className="result-credit">Photo: <a href={result.sourceUrl} target="_blank" rel="noreferrer">{result.imageCredit}</a> · <a href={result.licenseUrl} target="_blank" rel="noreferrer">{result.license}</a></p>}</div>
+    <div className="result-description"><span className="eyebrow">TREATMENT</span><h3>{result.title}</h3><p>{result.description}</p></div>
   </article>
 }

@@ -11,5 +11,6 @@ export default function ResultsPage() {
       <p>Illustrative examples of common dental treatments. Every smile and treatment plan is different.</p>
     </div>
     <div className="results-grid">{clinicConfig.smileResults.map((result, index) => <CompareSlider result={result} key={`${result.title}-${index}`} />)}</div>
+    <details className="results-credits"><summary>Image credits</summary><ul>{clinicConfig.smileResults.filter(result => result.imageCredit).map(result => <li key={result.title}><strong>{result.title}:</strong> <a href={result.sourceUrl} target="_blank" rel="noreferrer">{result.imageCredit}</a> · <a href={result.licenseUrl} target="_blank" rel="noreferrer">{result.license}</a></li>)}</ul></details>
   </div></section>
 }
