@@ -14,7 +14,7 @@ export default function DentistsPage() {
 
   return <section className="directory-page"><div className="container">
     <a className="back-link" href="#home"><ArrowLeft size={16} /> Back to home</a>
-    <div className="directory-heading"><span className="eyebrow">THE PEOPLE BEHIND YOUR CARE</span><h1>Meet our <em>dentists.</em></h1><p>Meet the dental professionals caring for Al Aziz Dental Clinic patients.</p></div>
+    <div className="directory-heading"><span className="eyebrow">THE PEOPLE BEHIND YOUR CARE</span><h1>Meet our <em>team.</em></h1><p>Meet the dental professionals and support team at Al Aziz Dental Clinic.</p></div>
     <div className="dentists-grid">{clinicConfig.dentists.map((dentist, index) => {
       const facts = [
         { label: 'QUALIFICATIONS', value: dentist.qualifications, Icon: GraduationCap },
